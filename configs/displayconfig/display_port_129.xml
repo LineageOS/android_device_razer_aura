@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The LineageOS Project
+
+     SPDX-License-Identifier: Apache-2.0
+-->
+<!--
+     Scale the density with the resolution, so the 1080x1920 mode of the
+     display shows the same layout as the 1440x2560 one.
+-->
+<displayConfiguration>
+    <name>Built-In Display</name>
+    <densityMapping>
+        <density>
+            <height>2560</height>
+            <width>1440</width>
+            <density>560</density>
+        </density>
+        <density>
+            <height>1920</height>
+            <width>1080</width>
+            <density>420</density>
+        </density>
+    </densityMapping>
+</displayConfiguration>
