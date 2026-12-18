@@ -94,7 +94,7 @@ PRODUCT_PACKAGES += \
     android.hardware.audio@6.0-impl:32 \
     android.hardware.audio.effect@6.0-impl:32 \
     android.hardware.audio.service \
-    android.hardware.soundtrigger@2.2-impl:32 \
+    android.hardware.soundtrigger@2.3-impl:32 \
     audio.primary.sdm845 \
     audio.r_submix.default \
     audio.usb.default \
@@ -111,6 +111,7 @@ PRODUCT_PACKAGES += \
     libspkrprot \
     libtinycompress \
     libvolumelistener \
+    sound_trigger.primary.sdm845 \
     tinymix
 
 PRODUCT_COPY_FILES += \
