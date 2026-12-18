@@ -52,7 +52,7 @@ vendor/lib/soundfx/libshoebox.so
 # Bluetooth - from SHIFT6MQ.SOS.5.0.G.20240820-RELEASE-OTA
 vendor/bin/hw/android.hardware.bluetooth@1.0-service-qti|5acf94f38e47c2ec43c95e132dfe7b5d71ec41c4|83a6ab350a25a92b57a8e17c6ffa66c93b188ce3
 vendor/etc/init/android.hardware.bluetooth@1.0-service-qti.rc|a979981c55f3dcaf6cf2212e71b901ca4d58b959
-vendor/lib/btaudio_offload_if.so:vendor/lib/libbthost_if.so|4b8af51822ea40ef3d85a4e52f1a03def093ab98|3014d3e350dc266476c7942d5c3a98fa815e7fcc
+vendor/lib/btaudio_offload_if.so|4b8af51822ea40ef3d85a4e52f1a03def093ab98
 vendor/lib/hw/android.hardware.bluetooth@1.0-impl-qti.so|af79014394920f20f846d318a942cd1fad2113e0
 vendor/lib/hw/vendor.qti.hardware.bluetooth_sar@1.0-impl.so|d61917bfbbc2457bfd8ab5b1f48d5ea61b7e140c
 vendor/lib/hw/vendor.qti.hardware.btconfigstore@1.0-impl.so|98048c8e4167c398fc56aad455c2a975dff56a07
@@ -60,7 +60,7 @@ vendor/lib/libbluetooth_audio_session_qti.so|aa2e6e3c234da2a76a023100f1742cad404
 vendor/lib/libbtnv.so|f3752ea03195c3ca3a407285674f7ba1feae6e34
 vendor/lib/vendor.qti.hardware.bluetooth_sar@1.0.so|536efcea8b87ac2186d15e7bb5f100d28bcb17ea
 vendor/lib/vendor.qti.hardware.fm@1.0.so|1cf748461829d82957bb994c26fe43965cd5ffd1
-vendor/lib64/btaudio_offload_if.so:vendor/lib64/libbthost_if.so|f9d7229e818a3044d56739d9d47462c4af726c02|88486894bbcc032782d9d6f5403d777df0e8dd13
+vendor/lib64/btaudio_offload_if.so|f9d7229e818a3044d56739d9d47462c4af726c02
 vendor/lib64/hw/android.hardware.bluetooth@1.0-impl-qti.so|0232c83c7261301e39afbffad6c8985876e16241
 vendor/lib64/hw/vendor.qti.hardware.bluetooth_sar@1.0-impl.so|ebdfcc7064fc144acf6cba300486c6394af3d73b
 vendor/lib64/hw/vendor.qti.hardware.btconfigstore@1.0-impl.so|5e06b7b33d084975d6326875268cb237ad6d8559

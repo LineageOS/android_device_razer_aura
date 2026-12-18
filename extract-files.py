@@ -106,8 +106,6 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/bin/hw/android.hardware.drm@1.1-service.widevine': blob_fixup()
         .replace_needed('libhidltransport.so', 'libhidlbase.so')
         .remove_needed('libhwbinder.so'),
-    ('vendor/lib/libbthost_if.so', 'vendor/lib64/libbthost_if.so'): blob_fixup()
-        .fix_soname(),
     ('vendor/lib/libgps.utils.so', 'vendor/lib64/libgps.utils.so'): blob_fixup()
         .replace_needed('libcutils.so', 'libprocessgroup.so'),
     'vendor/lib/libmmcamera_faceproc.so': blob_fixup()
