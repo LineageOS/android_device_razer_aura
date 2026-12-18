@@ -106,9 +106,6 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/bin/hw/android.hardware.drm@1.1-service.widevine': blob_fixup()
         .replace_needed('libhidltransport.so', 'libhidlbase.so')
         .remove_needed('libhwbinder.so'),
-    'vendor/lib/hw/audio.primary.sdm845.so': blob_fixup()
-        .add_needed('libprocessgroup.so')
-        .replace_needed('libtinycompress_vendor.so', 'libtinycompress.so'),
     ('vendor/lib/libbthost_if.so', 'vendor/lib64/libbthost_if.so'): blob_fixup()
         .fix_soname(),
     ('vendor/lib/libgps.utils.so', 'vendor/lib64/libgps.utils.so'): blob_fixup()
