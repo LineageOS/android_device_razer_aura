@@ -91,28 +91,30 @@ PRODUCT_PACKAGES += \
 
 # Audio
 PRODUCT_PACKAGES += \
-    android.hardware.audio@6.0-impl:32 \
-    android.hardware.audio.effect@6.0-impl:32 \
-    android.hardware.audio.service \
-    android.hardware.soundtrigger@2.3-impl:32 \
-    audio.primary.sdm845 \
-    audio.r_submix.default \
-    audio.usb.default \
-    liba2dpoffload \
-    libbatterylistener \
-    libcomprcapture \
-    libexthwplugin \
-    libhdmiedid \
-    libhfp \
-    libqcompostprocbundle \
-    libqcomvisualizer \
-    libqcomvoiceprocessing \
-    libsndmonitor \
-    libspkrprot \
+    android.hardware.audio@6.0-impl:64 \
+    android.hardware.audio.effect@6.0-impl:64 \
+    android.hardware.audio.service:64 \
+    android.hardware.soundtrigger@2.3-impl:64 \
+    audio.primary.sdm845:64 \
+    audio.r_submix.default:64 \
+    audio.usb.default:64 \
+    liba2dpoffload:64 \
+    libbatterylistener:64 \
+    libcomprcapture:64 \
+    libexthwplugin:64 \
+    libhdmiedid:64 \
+    libhfp:64 \
+    libqcompostprocbundle:64 \
+    libqcomvisualizer:64 \
+    libqcomvoiceprocessing:64 \
+    libsndmonitor:64 \
+    libspkrprot:64 \
     libtinycompress \
-    libvolumelistener \
-    sound_trigger.primary.sdm845 \
+    libvolumelistener:64 \
+    sound_trigger.primary.sdm845:64 \
     tinymix
+
+$(call soong_config_set,android_hardware_audio,run_64bit,true)
 
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/audio/audio_output_policy.conf:$(TARGET_COPY_OUT_VENDOR)/etc/audio_output_policy.conf \
@@ -137,8 +139,8 @@ PRODUCT_COPY_FILES += \
 
 # Bluetooth
 PRODUCT_PACKAGES += \
-    android.hardware.bluetooth.audio@2.0-impl:32 \
-    audio.bluetooth.default
+    android.hardware.bluetooth.audio@2.0-impl:64 \
+    audio.bluetooth.default:64
 
 # Boot control
 PRODUCT_PACKAGES += \

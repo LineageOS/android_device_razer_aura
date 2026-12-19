@@ -17,7 +17,6 @@ vendor/etc/acdbdata/RC2/workspaceFile.qwsp
 # ADSP - from SHIFT6MQ.SOS.5.0.G.20240820-RELEASE-OTA
 vendor/bin/adsprpcd|7fb46c11d19f795e0af2f36764d000adccfcdf94
 vendor/etc/init/vendor.qti.adsprpc-guestos-service.rc|5de36026ce241c83c69bb0d149bf271e19c114c9
-vendor/lib/libadsp_default_listener.so|fa20b98900255989e85f42b8187f868f55ac75a2
 vendor/lib/libadsprpc.so|a3c874f3b6a019d9989c7a738342e5ae759e82cf
 vendor/lib64/libadsp_default_listener.so|f5bad0f70a6948f915aa8daf393980881af6a4c2
 vendor/lib64/libadsprpc.so|87f3fd81dbb5dc5c2c55f2ad210380589d76730b
@@ -34,32 +33,24 @@ vendor/lib/rfsa/adsp/libsns_device_mode_skel.so
 vendor/lib/rfsa/adsp/libsns_low_lat_stream_skel.so
 
 # Audio
-vendor/lib/libacdb-fts.so
-vendor/lib/libacdbloader.so
-vendor/lib/libacdbrtac.so
-vendor/lib/libadiertac.so
-vendor/lib/libaudcal.so
-vendor/lib/libcsd-client.so
-vendor/lib/libqtigef.so
+vendor/lib64/libacdb-fts.so
+vendor/lib64/libacdbloader.so
+vendor/lib64/libacdbrtac.so
+vendor/lib64/libadiertac.so
+vendor/lib64/libaudcal.so
+vendor/lib64/libcsd-client.so
+vendor/lib64/libqtigef.so
 
 # Audio (speaker amplifier) firmware
 vendor/firmware/tfa98xx.cnt
 
 # Audio FX modules
-vendor/lib/soundfx/libasphere.so
-vendor/lib/soundfx/libshoebox.so
+vendor/lib64/soundfx/libasphere.so
+vendor/lib64/soundfx/libshoebox.so
 
 # Bluetooth - from SHIFT6MQ.SOS.5.0.G.20240820-RELEASE-OTA
 vendor/bin/hw/android.hardware.bluetooth@1.0-service-qti|5acf94f38e47c2ec43c95e132dfe7b5d71ec41c4|83a6ab350a25a92b57a8e17c6ffa66c93b188ce3
 vendor/etc/init/android.hardware.bluetooth@1.0-service-qti.rc|a979981c55f3dcaf6cf2212e71b901ca4d58b959
-vendor/lib/btaudio_offload_if.so|4b8af51822ea40ef3d85a4e52f1a03def093ab98
-vendor/lib/hw/android.hardware.bluetooth@1.0-impl-qti.so|af79014394920f20f846d318a942cd1fad2113e0
-vendor/lib/hw/vendor.qti.hardware.bluetooth_sar@1.0-impl.so|d61917bfbbc2457bfd8ab5b1f48d5ea61b7e140c
-vendor/lib/hw/vendor.qti.hardware.btconfigstore@1.0-impl.so|98048c8e4167c398fc56aad455c2a975dff56a07
-vendor/lib/libbluetooth_audio_session_qti.so|aa2e6e3c234da2a76a023100f1742cad4048dacd
-vendor/lib/libbtnv.so|f3752ea03195c3ca3a407285674f7ba1feae6e34
-vendor/lib/vendor.qti.hardware.bluetooth_sar@1.0.so|536efcea8b87ac2186d15e7bb5f100d28bcb17ea
-vendor/lib/vendor.qti.hardware.fm@1.0.so|1cf748461829d82957bb994c26fe43965cd5ffd1
 vendor/lib64/btaudio_offload_if.so|f9d7229e818a3044d56739d9d47462c4af726c02
 vendor/lib64/hw/android.hardware.bluetooth@1.0-impl-qti.so|0232c83c7261301e39afbffad6c8985876e16241
 vendor/lib64/hw/vendor.qti.hardware.bluetooth_sar@1.0-impl.so|ebdfcc7064fc144acf6cba300486c6394af3d73b
@@ -70,12 +61,8 @@ vendor/lib64/vendor.qti.hardware.bluetooth_sar@1.0.so|d11a6abbaddbfee605c57a1a23
 vendor/lib64/vendor.qti.hardware.fm@1.0.so|9eb88f44f2231ca4f39bee678e3f71de8ef6ebb4
 
 # ANT+
-system/lib/com.qualcomm.qti.ant@1.0.so:system_ext/lib/com.qualcomm.qti.ant@1.0.so
-system/lib/libantradio.so:system_ext/lib/libantradio.so
 system/lib64/com.qualcomm.qti.ant@1.0.so:system_ext/lib64/com.qualcomm.qti.ant@1.0.so
 system/lib64/libantradio.so:system_ext/lib64/libantradio.so
-vendor/lib/com.qualcomm.qti.ant@1.0.so;MODULE_SUFFIX=_vendor
-vendor/lib/hw/com.qualcomm.qti.ant@1.0-impl.so
 vendor/lib64/com.qualcomm.qti.ant@1.0.so;MODULE_SUFFIX=_vendor
 vendor/lib64/hw/com.qualcomm.qti.ant@1.0-impl.so
 
@@ -481,17 +468,6 @@ vendor/lib64/libkeymasterutils.so
 vendor/lib64/libspcom.so
 
 # Listen
-vendor/lib/libadpcmdec.so
-vendor/lib/libcapiv2svacnn.so
-vendor/lib/libcapiv2vop.so
-vendor/lib/libgcs-calwrapper.so
-vendor/lib/libgcs-ipc.so
-vendor/lib/libgcs-osal.so
-vendor/lib/libgcs.so
-vendor/lib/liblistenjni.so
-vendor/lib/liblistensoundmodel2.so
-vendor/lib/libmulawdec.so
-vendor/lib/libsmwrapper.so
 vendor/lib64/libcapiv2svacnn.so
 vendor/lib64/libcapiv2vop.so
 vendor/lib64/libgcs-calwrapper.so
